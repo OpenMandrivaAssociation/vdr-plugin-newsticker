@@ -3,7 +3,7 @@
 Summary:	VDR plugin: Newsticker
 Name:		vdr-plugin-%plugin
 Version:	0.0.4
-Release:	20
+Release:	21
 Group:		Video
 License:	GPL
 URL:		https://www.wontorra.net/staticpages/index.php?page=newsticker
@@ -21,7 +21,7 @@ This plugin downloads rdf news-feeds and displays them on the tv.
 %setup -q -n %plugin-%{version}
 dos2unix *.[ch]
 chmod 0644 README HISTORY
-%patch1 -p1 -b .extra
+%patch 1 -p1 -b .extra
 %vdr_plugin_prep
 
 %vdr_plugin_params_begin %plugin
